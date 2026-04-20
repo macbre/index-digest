@@ -56,7 +56,7 @@ setup(
         'mysqlclient==2.3.2',
         'sql_metadata==2.20.0',
         'termcolor==3.1.0',
-        'yamlordereddictloader==0.4.2'
+        'yamlloader==1.6.0'
     ],
     entry_points={
         'console_scripts': [
