@@ -6,7 +6,7 @@ from __future__ import absolute_import
 from collections import OrderedDict
 
 import yaml
-import yamlordereddictloader
+import yamlloader
 
 import indexdigest
 
@@ -45,7 +45,7 @@ def format_yaml(database, reports):
     report['reports'] = [format_report(item) for item in reports]
 
     return yaml.dump(report,
-                     Dumper=yamlordereddictloader.Dumper,
+                     Dumper=yamlloader.ordereddict.Dumper,
                      default_flow_style=False,
                      explicit_start=True,
                      explicit_end=True)
